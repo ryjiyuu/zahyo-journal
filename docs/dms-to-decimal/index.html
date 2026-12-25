@@ -1,0 +1,282 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>度分秒と10進数の変換方法｜緯度経度の書き方を、計算例つきでやさしく解説｜ZAHYO Journal</title><meta name="description" content="緯度経度には、35°40′52″のような「度分秒」と、35.6812のような「10進数」の2つの書き方があります。度分秒から10進数へ、10進数から度分秒へ変換する方法を、計算例と早見表つきで解説します。南緯・西経の扱い、丸め方の注意、変換を確かめる方法もまとめました。">
+<link rel="canonical" href="https://ryjiyuu.github.io/zahyo-journal/dms-to-decimal/"><meta name="theme-color" content="#f4f1ec">
+<meta property="og:type" content="article"><meta property="og:title" content="度分秒と10進数の変換方法｜緯度経度の書き方を、計算例つきでやさしく解説｜ZAHYO Journal">
+<meta property="og:description" content="緯度経度には、35°40′52″のような「度分秒」と、35.6812のような「10進数」の2つの書き方があります。度分秒から10進数へ、10進数から度分秒へ変換する方法を、計算例と早見表つきで解説します。南緯・西経の扱い、丸め方の注意、変換を確かめる方法もまとめました。"><meta property="og:url" content="https://ryjiyuu.github.io/zahyo-journal/dms-to-decimal/">
+<meta property="og:site_name" content="ZAHYO Journal"><meta property="og:image" content="https://ryjiyuu.github.io/zahyo-journal/static/og/dms-to-decimal.jpg">
+<meta property="og:locale" content="ja_JP"><meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="ZAHYO Journal" href="https://ryjiyuu.github.io/zahyo-journal/rss.xml">
+<link rel="icon" href="https://ryjiyuu.github.io/zahyo-journal/static/icon.png"><script>document.documentElement.classList.add("js")</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Shippori+Mincho:wght@400;500;600&family=Noto+Sans+JP:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://ryjiyuu.github.io/zahyo-journal/static/style.css"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "度分秒と10進数の変換方法｜緯度経度の書き方を、計算例つきでやさしく解説", "description": "緯度経度には、35°40′52″のような「度分秒」と、35.6812のような「10進数」の2つの書き方があります。度分秒から10進数へ、10進数から度分秒へ変換する方法を、計算例と早見表つきで解説します。南緯・西経の扱い、丸め方の注意、変換を確かめる方法もまとめました。", "datePublished": "2026-12-21", "dateModified": "2026-12-21", "mainEntityOfPage": "https://ryjiyuu.github.io/zahyo-journal/dms-to-decimal/", "inLanguage": "ja", "articleSection": "座標と記念日", "author": {"@type": "Organization", "name": "ZAHYO Journal編集部", "url": "https://ryjiyuu.github.io/zahyo-journal/about/"}, "publisher": {"@type": "Organization", "name": "ZAHYO", "url": "https://ryjiyuu.github.io/zahyo-journal/about/", "logo": {"@type": "ImageObject", "url": "https://ryjiyuu.github.io/zahyo-journal/static/icon.png"}}, "image": "https://ryjiyuu.github.io/zahyo-journal/static/img/scenes/4309.webp", "keywords": "度分秒 10進数 変換,緯度経度 変換,度分秒 計算", "citation": ["https://support.google.com/maps/answer/18539?hl=ja", "https://maps.gsi.go.jp/", "https://www.gsi.go.jp/"]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://ryjiyuu.github.io/zahyo-journal/"}, {"@type": "ListItem", "position": 2, "name": "座標と記念日", "item": "https://ryjiyuu.github.io/zahyo-journal/c/zahyo/"}, {"@type": "ListItem", "position": 3, "name": "度分秒と10進数の変換方法｜緯度経度の書き方を、計算例つきでやさしく解説", "item": "https://ryjiyuu.github.io/zahyo-journal/dms-to-decimal/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "1分、1秒はどれくらいの距離ですか？", "acceptedAnswer": {"@type": "Answer", "text": "緯度の場合、1度はおよそ111キロメートルなので、1分はおよそ1.85キロメートル、1秒はおよそ31メートルです。経度の1分・1秒の長さは緯度によって変わり、日本付近では緯度より短くなります。"}}, {"@type": "Question", "name": "南緯や西経は、どう変換すればいいですか？", "acceptedAnswer": {"@type": "Answer", "text": "まず符号を気にせずに数字だけを変換し、最後に南緯・西経ならマイナスをつけます（10進数の場合）。度分秒で書くときは、マイナスの代わりにS（南）やW（西）をつけるのが一般的です。"}}, {"@type": "Question", "name": "変換した数字が合っているか確かめるには？", "acceptedAnswer": {"@type": "Answer", "text": "10進数にした座標を、Googleマップなどの地図アプリの検索欄に入力してみましょう。思っていた場所にピンが立てば、変換は正しくできています。度分秒の形でも入力できる地図アプリがあります。"}}]}</script></head><body><header class="hd on-dark">
+<a class="logo" href="https://ryjiyuu.github.io/zahyo-journal/" aria-label="ZAHYO Journal ホーム">ZAHYO<span>Journal</span></a>
+<button class="menu" aria-label="メニュー" aria-expanded="false" onclick="document.body.classList.toggle('nav-open');this.setAttribute('aria-expanded',document.body.classList.contains('nav-open'))"><i></i><i></i></button>
+<nav class="nav"><a href="https://ryjiyuu.github.io/zahyo-journal/c/size/">指輪のサイズ</a><a href="https://ryjiyuu.github.io/zahyo-journal/c/material/">素材と金属</a><a href="https://ryjiyuu.github.io/zahyo-journal/c/diamond/">ダイヤモンドと宝石</a><a href="https://ryjiyuu.github.io/zahyo-journal/c/bridal/">婚約・結婚指輪</a><a href="https://ryjiyuu.github.io/zahyo-journal/c/care/">お手入れ・保管</a><a href="https://ryjiyuu.github.io/zahyo-journal/c/zahyo/">座標と記念日</a><a href="https://ryjiyuu.github.io/zahyo-journal/about/">ZAHYOについて</a></nav></header>
+<main><article class="post">
+<header class="ph" style="--cv:url('https://ryjiyuu.github.io/zahyo-journal/static/img/scenes/4309.webp')" role="img" aria-label="晴れた日の東京の街並み">
+<div class="ph-in">
+<nav class="bc" aria-label="パンくず"><a href="https://ryjiyuu.github.io/zahyo-journal/">Journal</a><span>/</span><a href="https://ryjiyuu.github.io/zahyo-journal/c/zahyo/">座標と記念日</a></nav>
+<p class="eyebrow"><span>N° 036</span>Coordinates</p>
+<h1>度分秒と10進数の変換方法｜緯度経度の書き方を、計算例つきでやさしく解説</h1>
+<p class="ph-meta"><time datetime="2026-12-21">2026.12.21</time>・更新 <time datetime="2026-12-21">2026.12.21</time>・4分で読めます</p>
+</div></header>
+<div class="wrap">
+<section class="lede rv"><p class="eyebrow">Answer</p><p class="lede-t">度分秒を10進数にするには、「度＋分÷60＋秒÷3600」で計算します。たとえば35°40′52″は、35＋40÷60＋52÷3600＝約35.6811です。反対に10進数を度分秒にするには、小数部分に60をかけた整数部分が「分」、その残りの小数部分にさらに60をかけたものが「秒」になります。</p></section>
+<nav class="toc rv" aria-label="目次"><p class="eyebrow">Contents</p><ol><li><a href="#_1"><span>01</span>ふたつの「座標の書き方」</a></li><li><a href="#10"><span>02</span>度分秒と10進数</a></li><li><a href="#10_2"><span>03</span>度分秒 → 10進数</a></li><li><a href="#10_3"><span>04</span>10進数 → 度分秒</a></li><li><a href="#10_4"><span>05</span>早見表：分・秒の10進数</a></li><li><a href="#_9"><span>06</span>どれくらいの距離になる？</a></li><li><a href="#_10"><span>07</span>南緯・西経の扱い</a></li><li><a href="#_11"><span>08</span>丸め方の注意</a></li><li><a href="#_12"><span>09</span>変換を確かめる</a></li><li><a href="#_13"><span>10</span>座標を残すときに</a></li><li><a href="#_14"><span>11</span>まとめ</a></li></ol></nav>
+<div class="body"><h2 id="_1"><span class="no">01</span>ふたつの「座標の書き方」</h2>
+<p>地図で場所を調べると、緯度経度が「35.6812, 139.7671」のような数字で表示されます。一方で、古い地図や航海図、記念碑などでは「35°40′52″N 139°46′02″E」のような書き方を見かけることもあります。</p>
+<p>どちらも<strong>同じ場所を表す、別の書き方</strong>です。この記事では、ふたつの書き方を行き来する方法を、計算例つきで紹介します。緯度経度そのものの意味は「<a href="../latitude-longitude/">緯度と経度の読み方</a>」で解説しています。</p>
+<h2 id="10"><span class="no">02</span>度分秒と10進数</h2>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>書き方</th>
+<th>例</th>
+<th>よく使われる場面</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>度分秒（DMS）</td>
+<td>35°40′52″</td>
+<td>地図帳、航海、測量、記念碑</td>
+</tr>
+<tr>
+<td>10進数（DD）</td>
+<td>35.6812</td>
+<td>スマートフォンの地図アプリ、GPS、ウェブサービス</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="_2">度分秒のしくみ</h3>
+<p>時計と同じように、<strong>60で繰り上がる</strong>しくみです。</p>
+<ul>
+<li>1度 ＝ 60分（′）</li>
+<li>1分 ＝ 60秒（″）</li>
+<li>つまり、1度 ＝ 3600秒</li>
+</ul>
+<h3 id="10_1">10進数のしくみ</h3>
+<p>度を<strong>小数</strong>で表す書き方です。35.5度なら、35度と半分（30分）という意味になります。</p>
+<h2 id="10_2"><span class="no">03</span>度分秒 → 10進数</h2>
+<h3 id="_3">計算式</h3>
+<blockquote>
+<p><strong>10進数 ＝ 度 ＋ 分 ÷ 60 ＋ 秒 ÷ 3600</strong></p>
+</blockquote>
+<h3 id="_4">計算例</h3>
+<p><strong>35°40′52″</strong> を10進数にしてみます。</p>
+<ol>
+<li>度：35</li>
+<li>分：40 ÷ 60 ＝ 0.66667</li>
+<li>秒：52 ÷ 3600 ＝ 0.01444</li>
+<li>合計：35 ＋ 0.66667 ＋ 0.01444 ＝ <strong>35.68111</strong></li>
+</ol>
+<p>小数点以下4桁に丸めると、<strong>35.6811</strong> になります。</p>
+<h3 id="_5">もうひとつの例</h3>
+<p><strong>139°46′02″</strong> の場合：</p>
+<ol>
+<li>度：139</li>
+<li>分：46 ÷ 60 ＝ 0.76667</li>
+<li>秒：2 ÷ 3600 ＝ 0.00056</li>
+<li>合計：<strong>139.76722</strong>（4桁なら139.7672）</li>
+</ol>
+<h2 id="10_3"><span class="no">04</span>10進数 → 度分秒</h2>
+<h3 id="_6">手順</h3>
+<ol>
+<li><strong>整数部分</strong>が「度」</li>
+<li><strong>小数部分に60をかけた数の整数部分</strong>が「分」</li>
+<li><strong>その残りの小数部分に、さらに60をかけた数</strong>が「秒」</li>
+</ol>
+<h3 id="_7">計算例</h3>
+<p><strong>35.6812</strong> を度分秒にしてみます。</p>
+<ol>
+<li>度：<strong>35</strong></li>
+<li>0.6812 × 60 ＝ 40.872 → 分：<strong>40</strong></li>
+<li>0.872 × 60 ＝ 52.32 → 秒：<strong>52</strong>（四捨五入）</li>
+</ol>
+<p>答えは <strong>35°40′52″</strong> です。</p>
+<h3 id="_8">もうひとつの例</h3>
+<p><strong>139.7671</strong> の場合：</p>
+<ol>
+<li>度：<strong>139</strong></li>
+<li>0.7671 × 60 ＝ 46.026 → 分：<strong>46</strong></li>
+<li>0.026 × 60 ＝ 1.56 → 秒：<strong>2</strong>（四捨五入）</li>
+</ol>
+<p>答えは <strong>139°46′02″</strong> です。</p>
+<h2 id="10_4"><span class="no">05</span>早見表：分・秒の10進数</h2>
+<p>よく使う値の早見表です。</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>度分秒</th>
+<th>10進数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1″</td>
+<td>約0.00028°</td>
+</tr>
+<tr>
+<td>10″</td>
+<td>約0.00278°</td>
+</tr>
+<tr>
+<td>30″</td>
+<td>約0.00833°</td>
+</tr>
+<tr>
+<td>1′</td>
+<td>約0.01667°</td>
+</tr>
+<tr>
+<td>10′</td>
+<td>約0.16667°</td>
+</tr>
+<tr>
+<td>15′</td>
+<td>0.25°</td>
+</tr>
+<tr>
+<td>30′</td>
+<td>0.5°</td>
+</tr>
+<tr>
+<td>45′</td>
+<td>0.75°</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="_9"><span class="no">06</span>どれくらいの距離になる？</h2>
+<p>緯度の1度は、およそ<strong>111キロメートル</strong>です。そこから、</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>単位</th>
+<th>緯度方向の距離の目安</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1度</td>
+<td>約111km</td>
+</tr>
+<tr>
+<td>1分</td>
+<td>約1.85km</td>
+</tr>
+<tr>
+<td>1秒</td>
+<td>約31m</td>
+</tr>
+<tr>
+<td>0.1秒</td>
+<td>約3m</td>
+</tr>
+</tbody>
+</table></div>
+<p>となります。10進数の小数点以下の桁数との関係は、</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>10進数の桁</th>
+<th>距離の目安</th>
+<th>度分秒でいうと</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>小数点以下3桁（0.001°）</td>
+<td>約111m</td>
+<td>約3.6秒</td>
+</tr>
+<tr>
+<td>小数点以下4桁（0.0001°）</td>
+<td>約11m</td>
+<td>約0.36秒</td>
+</tr>
+<tr>
+<td>小数点以下5桁（0.00001°）</td>
+<td>約1.1m</td>
+<td>約0.036秒</td>
+</tr>
+</tbody>
+</table></div>
+<p>です。経度の1度の長さは、赤道から離れるほど短くなります。日本付近（北緯35度前後）では、経度1度はおよそ91キロメートルです。</p>
+<h2 id="_10"><span class="no">07</span>南緯・西経の扱い</h2>
+<p>10進数では、<strong>南緯と西経をマイナス</strong>で表すのが一般的です。</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>度分秒</th>
+<th>10進数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>33°51′24″S</td>
+<td>-33.8567</td>
+</tr>
+<tr>
+<td>73°59′08″W</td>
+<td>-73.9856</td>
+</tr>
+</tbody>
+</table></div>
+<p>変換するときは、</p>
+<ol>
+<li>まず<strong>符号を気にせず</strong>、数字だけを変換する</li>
+<li>最後に、南緯・西経なら<strong>マイナスをつける</strong></li>
+</ol>
+<p>という順番にすると、間違えにくくなります。マイナスの値を、そのまま「度」と「分・秒」に分けて計算すると、結果がずれることがあるので注意しましょう。</p>
+<h2 id="_11"><span class="no">08</span>丸め方の注意</h2>
+<ul>
+<li><strong>途中で丸めない</strong>：計算の途中で数字を丸めると、最後にずれが大きくなる</li>
+<li><strong>秒が60になったら繰り上げる</strong>：たとえば59.7秒を四捨五入して60秒になったら、分に1を足して0秒にする</li>
+<li><strong>必要な細かさで丸める</strong>：残したい場所の細かさに合わせて、桁数や秒の小数を決める</li>
+</ul>
+<h2 id="_12"><span class="no">09</span>変換を確かめる</h2>
+<p>変換した数字が正しいか、地図で確かめましょう。</p>
+<ol>
+<li>10進数の座標を、<strong>Googleマップなどの検索欄</strong>に入力する</li>
+<li>思っていた場所に<strong>ピンが立つか</strong>確かめる</li>
+<li><strong>航空写真</strong>に切り替えて、ずれていないか見る</li>
+</ol>
+<p>場所の座標の調べ方は「<a href="../find-coordinates/">大切な場所の座標の調べ方</a>」で紹介しています。</p>
+<h2 id="_13"><span class="no">10</span>座標を残すときに</h2>
+<p>大切な場所の座標を、手紙に書いたり、アクセサリーに刻んだりするときは、度分秒と10進数のどちらでも同じ場所を表せます。</p>
+<ul>
+<li><strong>10進数</strong>：すっきり短く、地図アプリにそのまま入力できる</li>
+<li><strong>度分秒</strong>：記号が入り、クラシックな印象になる</li>
+</ul>
+<p>刻むときの書き方の考え方は「<a href="../coordinate-engraving/">座標を刻む</a>」にまとめています。</p>
+<h2 id="_14"><span class="no">11</span>まとめ</h2>
+<ul>
+<li>度分秒 → 10進数は「度＋分÷60＋秒÷3600」</li>
+<li>10進数 → 度分秒は、小数部分に60をかけて「分」、残りにまた60をかけて「秒」</li>
+<li>緯度の1分は約1.85km、1秒は約31m</li>
+<li>南緯・西経は、符号を外して変換し、最後にマイナス（またはS・W）をつける</li>
+<li>変換した数字は、地図で必ず確かめる</li>
+</ul>
+<p>同じ場所を、ふたつの言葉で書ける。数字の書き方を知ると、地図の上の一点が、少しだけ身近になります。</p></div>
+<section class="faq rv"><p class="eyebrow">Q&amp;A</p><h2 id="faq">よくある質問</h2><details><summary>1分、1秒はどれくらいの距離ですか？</summary><p>緯度の場合、1度はおよそ111キロメートルなので、1分はおよそ1.85キロメートル、1秒はおよそ31メートルです。経度の1分・1秒の長さは緯度によって変わり、日本付近では緯度より短くなります。</p></details><details><summary>南緯や西経は、どう変換すればいいですか？</summary><p>まず符号を気にせずに数字だけを変換し、最後に南緯・西経ならマイナスをつけます（10進数の場合）。度分秒で書くときは、マイナスの代わりにS（南）やW（西）をつけるのが一般的です。</p></details><details><summary>変換した数字が合っているか確かめるには？</summary><p>10進数にした座標を、Googleマップなどの地図アプリの検索欄に入力してみましょう。思っていた場所にピンが立てば、変換は正しくできています。度分秒の形でも入力できる地図アプリがあります。</p></details></section><section class="src rv"><p class="eyebrow">Sources</p><ul><li><a href="https://support.google.com/maps/answer/18539?hl=ja" rel="nofollow noopener" target="_blank">Google マップ ヘルプ：緯度と経度で場所を検索する</a></li><li><a href="https://maps.gsi.go.jp/" rel="nofollow noopener" target="_blank">国土地理院：地理院地図</a></li><li><a href="https://www.gsi.go.jp/" rel="nofollow noopener" target="_blank">国土地理院</a></li></ul><p class="upd">最終確認 2026.12.21　ZAHYO Journal編集部</p></section>
+</div>
+<aside class="interlude rv"><figure><img src="https://ryjiyuu.github.io/zahyo-journal/static/img/scenes/4309.webp" alt="晴れた日の東京の街並み" loading="lazy"></figure>
+<div><p class="eyebrow">ZAHYO</p><p class="il-t">大切な場所は、いつも数字で言える。</p>
+<p class="il-s">この記事は、座標をかたちにするジュエリーブランド ZAHYO の編集部がまとめています。</p>
+<a class="ln" href="https://ryjiyuu.github.io/zahyo-journal/about/">ZAHYOについて</a></div></aside>
+</article>
+<section class="more"><div class="sec-h rv"><p class="eyebrow">Continue reading</p><h2>次に読みたい</h2></div>
+<div class="grid3"><article class="card rv "><a href="https://ryjiyuu.github.io/zahyo-journal/birthplace-coordinates/"><figure class="cv"><img src="https://ryjiyuu.github.io/zahyo-journal/static/img/scenes/42728_s.webp" alt="木もれ日を見上げる女性" loading="lazy" decoding="async"></figure><p class="eyebrow"><span>N° 049</span>座標と記念日</p><h3>生まれた場所の座標を残す｜出生の記録から場所を調べる方法と、記念の残し方</h3><p class="ex">人生でいちばん最初の座標——それは、生まれた場所です。出生届に記録される「出生の場所」のこと、母子健康手帳や家族の記憶から生まれた病院や家を調べる方法、緯度経度に直す手順、出産の記念や誕生日の贈りものとして座標を残すアイデア、場所の情報を扱うときの注意をまとめました。</p><p class="meta"><time datetime="2026-12-26">2026.12.26</time>・4分で読めます</p></a></article><article class="card rv "><a href="https://ryjiyuu.github.io/zahyo-journal/coordinate-precision/"><figure class="cv"><img src="https://ryjiyuu.github.io/zahyo-journal/static/img/scenes/4437_s.webp" alt="人が行き交う街の通り" loading="lazy" decoding="async"></figure><p class="eyebrow"><span>N° 046</span>座標と記念日</p><h3>緯度経度は何桁あればいい？｜小数点以下の桁数と距離の目安、刻印やプレゼントに向く精度</h3><p class="ex">緯度経度の数字は、小数点以下の桁数によって、指し示す範囲の広さが変わります。小数点以下1桁から6桁までの距離の目安、経度が緯度によって変わる理由、度分秒の1分・1秒が何メートルか、スマートフォンの位置情報の精度、指輪の刻印やプレゼントにちょうどよい桁数をまとめました。</p><p class="meta"><time datetime="2026-12-25">2026.12.25</time>・4分で読めます</p></a></article><article class="card rv "><a href="https://ryjiyuu.github.io/zahyo-journal/famous-coordinates/"><figure class="cv"><img src="https://ryjiyuu.github.io/zahyo-journal/static/img/scenes/4840_s.webp" alt="夕日に向かって両手を広げる人" loading="lazy" decoding="async"></figure><p class="eyebrow"><span>N° 038</span>座標と記念日</p><h3>世界と日本の「特別な座標」｜経緯度の原点、日本の東西南北の端、0度0分の地点</h3><p class="ex">地球の上には、数字そのものに意味がある「特別な座標」があります。日本のすべての位置の基準になる日本経緯度原点、日本の東西南北の端、経度0度の本初子午線、日本の時刻を決める東経135度、緯度0度・経度0度の地点など、法令や公的な資料をもとに紹介します。</p><p class="meta"><time datetime="2026-12-22">2026.12.22</time>・4分で読めます</p></a></article></div></section></main>
+<footer class="ft"><div class="ft-in">
+<p class="ft-logo">ZAHYO<span>Journal</span></p>
+<p class="ft-tag">私を、纏う。</p>
+<nav><a href="https://ryjiyuu.github.io/zahyo-journal/c/size/">指輪のサイズ</a><a href="https://ryjiyuu.github.io/zahyo-journal/c/material/">素材と金属</a><a href="https://ryjiyuu.github.io/zahyo-journal/c/diamond/">ダイヤモンドと宝石</a><a href="https://ryjiyuu.github.io/zahyo-journal/c/bridal/">婚約・結婚指輪</a><a href="https://ryjiyuu.github.io/zahyo-journal/c/care/">お手入れ・保管</a><a href="https://ryjiyuu.github.io/zahyo-journal/c/zahyo/">座標と記念日</a></nav>
+<p class="ft-meta"><a href="https://ryjiyuu.github.io/zahyo-journal/about/">ZAHYO</a><a href="https://ryjiyuu.github.io/zahyo-journal/about/">編集方針</a><a href="https://ryjiyuu.github.io/zahyo-journal/rss.xml">RSS</a><a href="https://ryjiyuu.github.io/zahyo-journal/llms.txt">llms.txt</a></p>
+<p class="ft-c">© 2026 ZAHYO</p></div></footer>
+<script>
+(function(){var io='IntersectionObserver'in window&&new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.rv').forEach(function(el){io?io.observe(el):el.classList.add('in')});
+var h=document.querySelector('.hd');if(h){var f=function(){h.classList.toggle('scrolled',scrollY>40)};addEventListener('scroll',f,{passive:true});f()}})();
+</script></body></html>
