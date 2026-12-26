@@ -193,3 +193,20 @@ a:hover .cv img{transform:scale(1.035)}
 .hero-l{font-family:var(--serif);font-size:clamp(17px,1.7vw,22px);line-height:2.1;letter-spacing:.06em;color:rgba(244,241,236,.92);margin:36px 0 0}
 .hero .hero-s{font-size:13px;letter-spacing:.08em;margin-top:22px}
 @media (max-width:760px){.hero-s br,.hero-l br{display:none}.hero .hero-s{line-height:2}}
+
+/* 2026-12-26 refinement: fewer words, more air */
+.card h3{font-size:clamp(17px,1.5vw,20px);line-height:1.7;letter-spacing:.08em;margin:0 0 14px}
+.card .eyebrow{margin-bottom:12px}
+.card .meta{font-size:12px;letter-spacing:.16em}
+.ph h1{font-size:clamp(28px,4.4vw,52px);line-height:1.5;letter-spacing:.08em}
+.ph-sub{font-family:var(--serif);font-size:clamp(14px,1.4vw,17px);line-height:2;letter-spacing:.06em;color:rgba(244,241,236,.82);margin:18px 0 0;max-width:34em}
+.feature h2{letter-spacing:.08em}
+.feature .ex{font-family:var(--serif);font-size:14.5px;line-height:2;letter-spacing:.06em}
+@media (max-width:640px){.grid{row-gap:64px}.card .cv{margin-bottom:20px}.card h3{font-size:18px}}
+
+/* 図解 */
+.fig{margin:56px auto 64px;max-width:560px}
+.fig-svg{display:block;width:100%;height:auto;overflow:visible}
+.fig-svg text{font-family:var(--serif);fill:var(--ink);letter-spacing:.04em}
+.fig-svg .s{fill:var(--grey)}.fig-svg .g{fill:var(--gold)}.fig-svg .num{font-family:var(--latin);letter-spacing:.06em}
+.fig figcaption{margin-top:22px;padding-top:14px;border-top:1px solid var(--line);font-size:12.5px;line-height:1.9;color:var(--grey);text-align:left}
