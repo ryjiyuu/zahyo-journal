@@ -210,3 +210,8 @@ a:hover .cv img{transform:scale(1.035)}
 .fig-svg text{font-family:var(--serif);fill:var(--ink);letter-spacing:.04em}
 .fig-svg .s{fill:var(--grey)}.fig-svg .g{fill:var(--gold)}.fig-svg .num{font-family:var(--latin);letter-spacing:.06em}
 .fig figcaption{margin-top:22px;padding-top:14px;border-top:1px solid var(--line);font-size:12.5px;line-height:1.9;color:var(--grey);text-align:left}
+/* 本文中の情景写真（人物と場所。ジュエリーの商品写真は使わない） */
+.photo{margin:64px calc(-1 * min(6vw,64px)) 72px}
+.photo img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;filter:saturate(.85)}
+.photo figcaption{font-family:var(--serif);font-size:13px;letter-spacing:.08em;color:var(--grey);margin:16px min(6vw,64px) 0;text-align:left}
+@media (max-width:640px){.photo{margin-left:-20px;margin-right:-20px}.photo figcaption{margin:14px 20px 0}}
