@@ -318,3 +318,22 @@ body{line-height:1.9;letter-spacing:.02em}
 .more{padding:48px 0}
 .ft{padding:40px var(--pad) 24px}.ft-in{gap:14px}
 .ft-logo{font-size:26px;gap:12px}.ft nav{padding-top:14px}.ft-c{margin-top:8px}
+
+/* 2026-12-30 トップ：カテゴリー → 新着記事 → おすすめ記事 */
+.cats{padding:26px var(--pad) 8px}
+.cats .sec-h,.index.new .sec-h,.index.pick .sec-h{margin-left:0;margin-right:0}
+.cats ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.cats li a{display:grid;grid-template-columns:64px minmax(0,1fr);grid-template-rows:1fr 1fr;column-gap:12px;height:66px;background:#faf8f4;border:1px solid var(--line);border-radius:6px;overflow:hidden;transition:border-color .3s}
+.cats li a:hover{border-color:var(--ink)}
+.cats img{grid-row:1/3;width:64px;height:64px;object-fit:cover;filter:saturate(.85)}
+.cats .nm{grid-column:2;align-self:end;font-family:var(--serif);font-size:13.5px;line-height:1.45;padding-right:6px}
+.cats .ct{grid-column:2;align-self:start;font-size:11px;color:var(--grey);line-height:1.6}
+.cats .all a{background:var(--ink);border-color:var(--ink);color:var(--paper);grid-template-columns:minmax(0,1fr);padding:0 14px}
+.cats .all .nm,.cats .all .ct{grid-column:1}.cats .all .ct{color:rgba(244,241,236,.6)}
+@media (max-width:899px){.cats ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.cats li a{grid-template-columns:52px minmax(0,1fr);column-gap:10px;height:56px}.cats img{width:52px;height:54px}.cats .nm{font-size:12.5px}}
+.index.new,.index.pick{padding:30px var(--pad) 0}
+.index.new .grid,.index.pick .grid{padding:0;grid-template-columns:repeat(3,minmax(0,1fr))}
+.index.pick{margin-top:36px;padding-bottom:44px;background:var(--paper2);border-top:1px solid var(--line)}
+@media (max-width:699px){.index.new .grid,.index.pick .grid{grid-template-columns:1fr}}
+@media (max-width:420px){.cats .nm{font-size:12px;letter-spacing:0}.cats li a{column-gap:8px}}
+@media (max-width:420px){.cats .nm{font-size:11.5px;padding-right:0}}
