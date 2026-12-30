@@ -169,7 +169,7 @@ a:hover .cv img{transform:scale(1.035)}
 .ft-logo span{font-style:italic;letter-spacing:.04em;font-size:.4em;opacity:.6}
 .ft-tag{font-family:var(--serif);color:rgba(244,241,236,.7);margin:0}
 .ft nav,.ft-meta{display:flex;flex-wrap:wrap;gap:10px 28px;font-size:12.5px;letter-spacing:.1em;color:rgba(244,241,236,.7);margin:0}
-.ft nav{padding-top:28px;border-top:1px solid rgba(244,241,236,.15)}
+.ft-meta{padding-top:28px;border-top:1px solid rgba(244,241,236,.15)}
 .ft a:hover{color:var(--gold2)}
 .ft-c{font-family:var(--latin);font-size:12px;letter-spacing:.2em;color:rgba(244,241,236,.4);margin:24px 0 0}
 .empty{grid-column:1/-1;color:var(--grey)}
