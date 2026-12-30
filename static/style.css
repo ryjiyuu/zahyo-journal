@@ -337,3 +337,5 @@ body{line-height:1.9;letter-spacing:.02em}
 @media (max-width:699px){.index.new .grid,.index.pick .grid{grid-template-columns:1fr}}
 @media (max-width:420px){.cats .nm{font-size:12px;letter-spacing:0}.cats li a{column-gap:8px}}
 @media (max-width:420px){.cats .nm{font-size:11.5px;padding-right:0}}
+/* カテゴリーに記事数は出さない（2026-12-30 オーナー指示） */
+.cats li a{grid-template-rows:1fr}.cats img{grid-row:1}.cats .nm{grid-row:1;align-self:center}
